@@ -1,0 +1,74 @@
+body {
+  background-color: white;
+  color: black;
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+/* Reset basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Task container */
+div {
+  background: #fff;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 15px;
+  color: #222;
+  font-size: 1.4em;
+}
+
+/* Inputs */
+input[type="text"] {
+  padding: 8px 10px;
+  width: 60%;
+  max-width: 300px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Paragraphs for displaying data */
+p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  min-height: 20px;
+}
+
+/* Dark mode button special styling */
+.dark-mode button {
+  background-color: #4caf50;
+}
+
+.dark-mode button:hover {
+  background-color: #2e7d32;
+}
